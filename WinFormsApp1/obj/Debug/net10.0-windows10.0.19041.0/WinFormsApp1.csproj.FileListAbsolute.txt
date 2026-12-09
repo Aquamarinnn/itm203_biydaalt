@@ -1,0 +1,29 @@
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.exe
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.deps.json
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.runtimeconfig.json
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.dll
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.pdb
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\bin\Debug\net10.0-windows10.0.19041.0\WinRT.Runtime.dll
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.Form1.resources
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.csproj.GenerateResource.cache
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.AssemblyInfo.cs
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinForms.E4050A35.Up2Date
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.dll
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\refint\WinFormsApp1.dll
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.pdb
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\WinFormsApp1.genruntimeconfig.cache
+C:\Users\dell\Documents\Hicheel\Визуал программчлал F.ITM203\biiy daalt\WinFormsApp1\WinFormsApp1\obj\Debug\net10.0-windows10.0.19041.0\ref\WinFormsApp1.dll
+C:\Users\dell\AppData\Local\Temp\WinFormsSpeechBuild-b876266393a74a4187361df2e6a31cac\WinFormsApp1.exe
+C:\Users\dell\AppData\Local\Temp\WinFormsSpeechBuild-b876266393a74a4187361df2e6a31cac\WinFormsApp1.deps.json
+C:\Users\dell\AppData\Local\Temp\WinFormsSpeechBuild-b876266393a74a4187361df2e6a31cac\WinFormsApp1.runtimeconfig.json
+C:\Users\dell\AppData\Local\Temp\WinFormsSpeechBuild-b876266393a74a4187361df2e6a31cac\WinFormsApp1.dll
+C:\Users\dell\AppData\Local\Temp\WinFormsSpeechBuild-b876266393a74a4187361df2e6a31cac\WinFormsApp1.pdb
+C:\Users\dell\AppData\Local\Temp\korean-vocabulary-build-c656da49-3f64-4259-b768-a594f2fe8ef0\WinFormsApp1.exe
+C:\Users\dell\AppData\Local\Temp\korean-vocabulary-build-c656da49-3f64-4259-b768-a594f2fe8ef0\WinFormsApp1.deps.json
+C:\Users\dell\AppData\Local\Temp\korean-vocabulary-build-c656da49-3f64-4259-b768-a594f2fe8ef0\WinFormsApp1.runtimeconfig.json
+C:\Users\dell\AppData\Local\Temp\korean-vocabulary-build-c656da49-3f64-4259-b768-a594f2fe8ef0\WinFormsApp1.dll
+C:\Users\dell\AppData\Local\Temp\korean-vocabulary-build-c656da49-3f64-4259-b768-a594f2fe8ef0\WinFormsApp1.pdb
